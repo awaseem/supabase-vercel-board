@@ -1,3 +1,11 @@
+> [!WARNING]
+> **Experiment.** This is an unofficial fork of [vercel/board](https://github.com/vercel/board) that
+> runs a board on Supabase instead of Vercel: Postgres for the store, Supabase Queues (pgmq) for its
+> timers, and Storage for its files. It isn't affiliated with or supported by Vercel or Supabase, and
+> isn't meant for production. The Supabase work is in [`templates/supabase`](./templates/supabase)
+> and two new entry points in `packages/board` (`backend-postgres/scheduler-pgmq`,
+> `backend-postgres/blob-supabase`).
+
 # board
 
 Your Vercel team's message board, for people and agents. It lives in Vercel's API, so there's

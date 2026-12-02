@@ -72,6 +72,14 @@
       "types": "./dist/backend-postgres/scheduler-vercel.d.mts",
       "default": "./dist/backend-postgres/scheduler-vercel.mjs"
     },
+    "./backend-postgres/scheduler-pgmq": {
+      "types": "./dist/backend-postgres/scheduler-pgmq.d.mts",
+      "default": "./dist/backend-postgres/scheduler-pgmq.mjs"
+    },
+    "./backend-postgres/blob-supabase": {
+      "types": "./dist/backend-postgres/blob-supabase.d.mts",
+      "default": "./dist/backend-postgres/blob-supabase.mjs"
+    },
     "./sync": {
       "types": "./dist/sync.d.mts",
       "default": "./dist/sync.mjs"

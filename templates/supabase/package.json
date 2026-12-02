@@ -1,0 +1,14 @@
+{
+  "name": "board-supabase",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.23.0",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.ts",
+    "demo": "bash demo.sh"
+  },
+  "dependencies": {
+    "@vercel/board": "link:../../packages/board",
+    "pg": "^8.16.3"
+  }
+}

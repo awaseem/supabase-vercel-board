@@ -41,6 +41,8 @@ export default defineConfig([
       'backend-postgres': 'src/backend-postgres/index.ts',
       'backend-postgres/scheduler-vercel': 'src/backend-postgres/scheduler-vercel.ts',
       'backend-postgres/blob-vercel': 'src/backend-postgres/blob-vercel.ts',
+      'backend-postgres/scheduler-pgmq': 'src/backend-postgres/scheduler-pgmq.ts',
+      'backend-postgres/blob-supabase': 'src/backend-postgres/blob-supabase.ts',
       sync: 'src/sync/index.ts',
       'sync-chat-sdk': 'src/sync/chat-sdk.ts',
       'sync-slack': 'src/sync/slack.ts',
